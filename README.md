@@ -1,4 +1,4 @@
-# CS2 Utility
+# CS2-UTILITY
 
 A Windows 10 and 11 batch utility for maintaining Counter-Strike 2, Steam, and Windows. Use it to find your CS2 installation, set up an autoexec, change launch options, clear shader caches, or reset CS2 Steam Cloud data.
 
